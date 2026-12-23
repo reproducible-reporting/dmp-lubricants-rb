@@ -3,6 +3,13 @@ SPDX-FileCopyrightText: 2024 RepRep's DMP Template Authors <https://github.com/r
 SPDX-License-Identifier: CC-BY-NC-SA-4.0
 -->
 
+> [!WARNING]
+> **This repository is archived.**
+> Its contents were migrated to
+> [reproducible-reporting/dmp-template](https://github.com/reproducible-reporting/dmp-template),
+> where this data management plan is maintained in
+> [`projects/lubricants-rb.yaml`](https://github.com/reproducible-reporting/dmp-template/blob/main/projects/lubricants-rb.yaml).
+
 # Data Management Plan "Lubricants-MD"
 
 [![Creative Commons License](https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
